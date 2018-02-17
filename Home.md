@@ -15,7 +15,7 @@ Auth successful.
 ..
 ```
 
-To not run initial API and authentication tests, pass `--no-tests`:
+A speedup can be achieved by not running initial API and authentication tests via `--no-tests`:
 
 ```
 % ./slacker.py --no-tests -- command --arg1 --arg2 42..

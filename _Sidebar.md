@@ -7,3 +7,4 @@
   * [Overview](https://github.com/netromdk/slacker/wiki/Configuration#overview)
   * [Config location & format](https://github.com/netromdk/slacker/wiki/Configuration#config-location--format)
   * [Config fields](https://github.com/netromdk/slacker/wiki/Configuration#config-fields)
+  * [Custom REPL prompt](https://github.com/netromdk/slacker/wiki/Configuration#custom-repl-prompt)

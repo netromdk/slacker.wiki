@@ -30,3 +30,12 @@ Slacker uses JSON format for reading/writing configuration information and is lo
 |`read_only_str`    | `(read-only) `         | Displayed in the prompt when read-only mode |
 
 
+## Custom REPL prompt
+Slacker exposes the ability to configure the REPL prompt string. The prompt template string is read from the configuration file field `repl_prompt`.
+
+Default prompt template string is configured to `${ro}${w}> `.
+
+| Identifier | Description                                                    |
+|------------|----------------------------------------------------------------|
+|`${w}`      | Active Slack workspace name                                    |
+|`${ro}`     | Display `read_only_str` config field when read-only is enabled |

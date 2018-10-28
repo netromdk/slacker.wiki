@@ -5,6 +5,6 @@
   * [Inviting all users to a channel](https://github.com/netromdk/slacker/wiki/Examples#inviting-all-users-to-a-channel)
 * [Configuration](https://github.com/netromdk/slacker/wiki/Configuration)
   * [Overview](https://github.com/netromdk/slacker/wiki/Configuration#overview)
-  * [Config location & format](https://github.com/netromdk/slacker/wiki/Configuration#config-location--format)
+  * [Config format & location](https://github.com/netromdk/slacker/wiki/Configuration#config-location--format)
   * [Config fields](https://github.com/netromdk/slacker/wiki/Configuration#config-fields)
   * [Custom REPL prompt](https://github.com/netromdk/slacker/wiki/Configuration#custom-repl-prompt)

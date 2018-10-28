@@ -6,13 +6,14 @@ Slacker> config -h
 usage: config [-h] [--set-read-only] [--unset-read-only] [--reset]
 
 Shows current config state.
+https://github.com/netromdk/slacker/wiki/Configuration
 
 optional arguments:
   -h, --help         show this help message and exit
   --set-read-only    Set read-only mode.
   --unset-read-only  Unset read-only mode.
   --reset            Reset all config values to default and exit slacker (be
-                     careful!)
+                     careful!).
 ```
 
 ## Config format & location

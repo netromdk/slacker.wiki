@@ -15,7 +15,7 @@ optional arguments:
                      careful!)
 ```
 
-## Config location & format
+## Config format & location
 Slacker uses JSON format for reading/writing configuration information and is loaded from `~/.slacker`.
 > Config file location is non-configurable at the moment, although it would be trivial to add support for it via startup flag.
 
